@@ -1,148 +1,93 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2193b0,100:6dd5ed&height=200&section=header&text=Student%20Management%20System&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=IT%20Diploma%20Final%20Project%20%E2%80%94%20ESOFT%20Metro%20Campus&descSize=16&descAlignY=55&descColor=e0f7ff" width="100%" />
+<!-- Animated Custom Hero Banner -->
+<img src="./.github/assets/hero.svg" alt="Student Management System — C# Windows Forms & SQL Server" width="100%" />
 
 <br/>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-2193b0.svg?style=for-the-badge)](LICENSE)
-[![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)]()
-[![.NET](https://img.shields.io/badge/.NET_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)]()
-[![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)]()
-[![WinForms](https://img.shields.io/badge/Windows_Forms-0078D6?style=for-the-badge&logo=windows&logoColor=white)]()
+<!-- Animated Typing Tagline -->
+<a href="https://github.com/ShelumHansana/Student-Management-System">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2600&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=true&width=780&height=38&lines=Role-Based+Desktop+Academic+Suite+(Teacher+%E2%80%A2+Student+%E2%80%A2+Parent);Built+with+C%23+.NET+Windows+Forms+%26+Microsoft+SQL+Server;Auto-Sequential+Index+Generator+%2B+Index-Verified+Parent+Signup;6-Subject+Academic+Mark+Sheets%2C+Built-In+Calculator+%26+Notes+CRUD" alt="Student Management System Highlights" />
+</a>
 
-**A desktop-based student management system with role-based access for Teachers, Students, and Parents.**
-**Built with C# Windows Forms and Microsoft SQL Server.**
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-38BDF8?style=for-the-badge" alt="MIT License" /></a>
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/.NET_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET Framework" />
+  <img src="https://img.shields.io/badge/Windows_Forms-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="WinForms" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+</p>
+
+<p align="center">
+  <a href="#-overview">🔍 Overview</a> •
+  <a href="#-role-portals--features">✨ Features</a> •
+  <a href="#-architecture">🏗️ Architecture</a> •
+  <a href="#-database-schema">🗄️ ER Schema</a> •
+  <a href="#-getting-started">🚀 Getting Started</a> •
+  <a href="#-project-structure">📂 Project Structure</a>
+</p>
 
 </div>
-
----
-
-## 📋 Table of Contents
-
-- [Overview](#-overview)
-- [Features](#-features)
-- [Tech Stack](#-tech-stack)
-- [Architecture](#-architecture)
-- [Database Schema](#-database-schema)
-- [Getting Started](#-getting-started)
-- [Screenshots](#-screenshots)
-- [Project Structure](#-project-structure)
-- [Roadmap](#-roadmap)
-- [License](#-license)
 
 ---
 
 ## 🔍 Overview
 
-The **Student Management System** is a comprehensive Windows desktop application developed as the final project for the IT Diploma program at ESOFT Metro Campus. It provides a complete solution for managing student records, academic marks, and user authentication with three distinct user roles.
-
-### 🎯 Problem Statement
-
-Schools and educational institutions face challenges with:
-- Manual, paper-based student registration
-- Difficulty tracking student academic performance
-- Lack of separate access portals for teachers, students, and parents
-- No centralized system for notes and communication
-
-### 💡 Solution
-
-A role-based desktop application that digitizes student management:
-- **Teachers** can register students, manage records (CRUD), and enter academic marks
-- **Students** can view their marks, calculate grades, and manage personal notes
-- **Parents** can monitor their child's academic progress and maintain notes
+The **Student Management System** is a multi-role Windows desktop application developed as the **IT Diploma Final Project at ESOFT Metro Campus**. Engineered with **C# Windows Forms (`.NET Framework`)** and **Microsoft SQL Server (`ADO.NET`)**, it replaces paper-heavy school workflows with dedicated, authenticated portals for **Teachers**, **Students**, and **Parents**.
 
 ---
 
-## ✨ Features
-
-<div align="center">
+## ✨ Role Portals & Features
 
 | 👨‍🏫 **Teacher Portal** | 🎒 **Student Portal** | 👨‍👩‍👧 **Parent Portal** |
-|---|---|---|
-| Student Registration (CRUD) | View Academic Marks | View Child's Marks |
-| Auto-generated Index Numbers | Total & Percentage Calculator | Personal Notes (CRUD) |
-| Search Students by Index No | Built-in Calculator Tool | Contact Information |
-| Enter Subject Marks | Personal Notes (CRUD) | Secure Login |
-| Data Grid View | Secure Login & Signup | Signup via Index Verification |
+| :--- | :--- | :--- |
+| Full Student Registration (`CRUD`) | Index-Verified Account Registration | Index-Verified Parent Registration & Agreement |
+| Auto-Sequential Index IDs (`SIst000001`…) | View 6-Subject Academic Mark Sheets | Real-Time Child Mark Sheet Inspection |
+| Search & Filter Records via `DataGridView` | Automatic Total & Percentage Calculation | Date-Indexed Personal Notes (`Save`/`Search`/`Delete`) |
+| 6-Subject Term Marks Entry & Updates | Built-In Arithmetic Calculator & Notes CRUD | Dedicated Secure Login Portal |
 
-</div>
-
-### Key Highlights
-
-- 🔐 **Role-Based Authentication** — Separate login portals for Teacher, Student, and Parent
-- 📝 **Full CRUD Operations** — Create, Read, Update, Delete student records
-- 🔢 **Auto Index Number Generation** — Automatic sequential index number assignment (`SIst000001`, `SIst000002`...)
-- 📊 **Academic Progress Tracking** — View marks for Mathematics, Science, Sinhala, Buddhism, History, English
-- 📱 **Index Number Verification** — Students/Parents must verify their index number before signup
-- 🧮 **Built-in Calculator** — Addition, Subtraction, Multiplication, Division, Percentage
-- 📓 **Notes System** — Date-based notes with Save, Search, and Delete functionality
-- ✅ **Input Validation** — NIC number validation, phone number validation, gender selection checks
-- 🔒 **Password Security** — Show/hide password toggle with system password characters
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-| Layer | Technology | Purpose |
-|---|---|---|
-| **Language** | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) | Application logic |
-| **Framework** | ![.NET](https://img.shields.io/badge/.NET_Framework_4.7+-512BD4?style=flat-square&logo=dotnet&logoColor=white) | Runtime framework |
-| **UI** | ![WinForms](https://img.shields.io/badge/Windows_Forms-0078D6?style=flat-square&logo=windows&logoColor=white) | Desktop GUI |
-| **Database** | ![SQL Server](https://img.shields.io/badge/SQL_Server_2019-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) | Data storage |
-| **ORM** | ![ADO.NET](https://img.shields.io/badge/ADO.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) | Database connectivity |
-| **IDE** | ![Visual Studio](https://img.shields.io/badge/Visual_Studio_2022-5C2D91?style=flat-square&logo=visualstudio&logoColor=white) | Development environment |
-
-</div>
+### Key Engineering Highlights
+- 🔐 **Index-Gated Onboarding** — `IndexNoCheckerforStudent` and `IdexNoCheckerforParent` verify that an official teacher-issued student index exists in SQL Server before allowing Student or Parent account creation.
+- 🔢 **Sequential Index Generator** — Automatically generates formatted, collision-free student index numbers (`SIst000001`, `SIst000002`, …).
+- 📊 **6-Subject Academic Tracking** — Stores and evaluates marks across **Mathematics, Science, Sinhala, Buddhism, History, and English**.
+- ✅ **Strict Form Validation** — Validates NIC format, phone numbers, gender selection, and password visibility toggles across all forms.
 
 ---
 
 ## 🏗️ Architecture
 
 ```mermaid
-graph TB
-    subgraph Presentation["🖥️ Presentation Layer (Windows Forms)"]
-        TL["Teacher Login & Dashboard"]
-        SL["Student Login & Dashboard"]
-        PL["Parent Login & Dashboard"]
+flowchart TB
+    subgraph UI["🖥️ Presentation Layer (C# Windows Forms — EsoftProject)"]
+        Home["Home Portal Selector"]
+        T["Teacher Login • Registration • Marks Entry"]
+        S["Student Index Checker • Login • Marks • Calculator"]
+        P["Parent Index Checker • Agreement • Login • Marks & Notes"]
     end
 
-    subgraph Business["⚙️ Business Logic Layer"]
-        Auth["Authentication Manager"]
-        CRUD["Student CRUD Manager"]
-        Marks["Marks Manager"]
-        Notes["Notes Manager"]
-        Calc["Calculator Engine"]
-        IDGen["Index Number Generator"]
+    subgraph Logic["⚙️ Application & Validation Layer"]
+        Auth["Role Authentication & Index Verification"]
+        IDGen["Sequential Index Generator (SIst######)"]
+        CRUD["Student, Marks & Notes Controllers"]
+        Calc["Built-In Calculator Engine"]
     end
 
-    subgraph Data["💾 Data Access Layer (ADO.NET)"]
-        DB["SQL Server Database"]
+    subgraph DB["💾 Data Layer (ADO.NET)"]
+        SQL[("Microsoft SQL Server\n(7 Relational Tables)")]
     end
 
-    TL --> Auth
-    SL --> Auth
-    PL --> Auth
-    TL --> CRUD
-    TL --> Marks
-    TL --> IDGen
-    SL --> Marks
-    SL --> Notes
-    SL --> Calc
-    PL --> Marks
-    PL --> Notes
-    Auth --> DB
-    CRUD --> DB
-    Marks --> DB
-    Notes --> DB
+    Home --> T & S & P
+    T --> Auth & IDGen & CRUD
+    S --> Auth & CRUD & Calc
+    P --> Auth & CRUD
+    Auth & IDGen & CRUD --> SQL
 ```
 
 ---
 
 ## 🗄️ Database Schema
 
-The system uses **7 database tables** for complete data management:
+Backed by **7 relational tables** in Microsoft SQL Server:
 
 ```mermaid
 erDiagram
@@ -150,6 +95,15 @@ erDiagram
         int ID PK
         string Username
         string Password
+    }
+    StudentRegistration {
+        int ID PK
+        string IndexNo UK
+        string FullName
+        string NIC
+        string Gender
+        string Address
+        string PhoneNo
     }
     StudentSignup {
         int ID PK
@@ -162,15 +116,6 @@ erDiagram
         string IndexNo FK
         string Username
         string Password
-    }
-    StudentRegistration {
-        int ID PK
-        string IndexNo UK
-        string FullName
-        string NIC
-        string Gender
-        string Address
-        string PhoneNo
     }
     StudentMarks {
         int ID PK
@@ -195,11 +140,11 @@ erDiagram
         string NoteContent
     }
 
-    TeacherLogin ||--o{ StudentRegistration : "manages"
+    TeacherLogin ||--o{ StudentRegistration : "registers"
     StudentRegistration ||--o| StudentMarks : "has"
-    StudentRegistration ||--o{ StudentNotes : "writes"
-    StudentRegistration ||--o| StudentSignup : "creates"
-    StudentRegistration ||--o| ParentSignup : "creates"
+    StudentRegistration ||--o| StudentSignup : "verifies"
+    StudentRegistration ||--o| ParentSignup : "verifies"
+    StudentRegistration ||--o{ StudentNotes : "authors"
     StudentRegistration ||--o{ ParentNotes : "linked"
 ```
 
@@ -208,139 +153,58 @@ erDiagram
 ## 🚀 Getting Started
 
 ### Prerequisites
+- **Visual Studio 2019 / 2022** with `.NET Desktop Development` workload
+- **Microsoft SQL Server 2017+** (Express or Developer Edition) & **SSMS**
+- **.NET Framework 4.7+**
 
-- **Visual Studio 2019+** (Community Edition or higher)
-- **Microsoft SQL Server 2017+** (Express Edition works)
-- **SQL Server Management Studio (SSMS)** — for database setup
-- **.NET Framework 4.7+** runtime
-
-### Installation
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/ShelumHansana/Student-Management-System.git
-cd Student-Management-System
-```
-
-### Database Setup
-
-1. Open **SQL Server Management Studio (SSMS)**
-2. Connect to your SQL Server instance
-3. Create a new database named `StudentManagementDB`
-4. Run the SQL scripts in the `/Database` folder (if available), or create the tables using the schema above
-5. Update the connection string in the project:
-
-```csharp
-// Update in your connection string configuration
-string connectionString = "Data Source=YOUR_SERVER;Initial Catalog=StudentManagementDB;Integrated Security=True";
-```
-
-### Running the Application
-
-1. Open `StudentManagementSystem.sln` in **Visual Studio**
-2. Restore NuGet packages if prompted
-3. Set the startup project
-4. Press **F5** or click **Start** to run
-
-### Default Credentials
-
-| Role | Username | Password |
-|---|---|---|
-| Teacher | `admin` | `admin123` |
-
-> **Note:** Students and Parents must register via the signup form after verifying their index number.
+### Setup & Run
+1. **Clone the Repository:**
+   ```bash
+   git clone https://github.com/ShelumHansana/Student-Management-System.git
+   cd Student-Management-System
+   ```
+2. **Configure SQL Server:** Create the database in SSMS matching the 7-table schema above and update the `Data Source` connection string inside `EsoftProject/App.config` (and form data connections if pointing to a custom SQL instance).
+3. **Launch in Visual Studio:** Open **`EsoftProject.sln`**, build the solution (`Ctrl + Shift + B`), and press **`F5`** to run.
 
 ---
 
-## 📸 Screenshots
+## 📂 Project Structure
 
-> **📌 Coming Soon** — Screenshots of each portal will be added here.
-
-<!--
-Uncomment and add your screenshots:
-
-<div align="center">
-
-### Teacher Portal
-<img src="screenshots/teacher-login.png" width="45%" />
-<img src="screenshots/teacher-dashboard.png" width="45%" />
-
-### Student Portal
-<img src="screenshots/student-login.png" width="45%" />
-<img src="screenshots/student-marks.png" width="45%" />
-
-### Parent Portal
-<img src="screenshots/parent-login.png" width="45%" />
-<img src="screenshots/parent-view.png" width="45%" />
-
-</div>
--->
-
----
-
-## 📁 Project Structure
-
-```
+```text
 Student-Management-System/
-├── Database/
-│   └── setup.sql              # Database creation scripts
-├── Properties/
-│   └── AssemblyInfo.cs        # Assembly metadata
-├── Resources/
-│   └── images/                # UI icons & backgrounds
-├── Forms/
-│   ├── LoginForm.cs           # Main login selection
-│   ├── TeacherLogin.cs        # Teacher authentication
-│   ├── TeacherDashboard.cs    # Student CRUD & marks entry
-│   ├── StudentLogin.cs        # Student authentication
-│   ├── StudentSignup.cs       # Student registration
-│   ├── StudentDashboard.cs    # Marks view & calculator
-│   ├── ParentLogin.cs         # Parent authentication
-│   ├── ParentSignup.cs        # Parent registration
-│   ├── ParentDashboard.cs     # Child progress view
-│   ├── Calculator.cs          # Built-in calculator
-│   └── Notes.cs               # Notes management
-├── Helpers/
-│   ├── DatabaseHelper.cs      # ADO.NET database operations
-│   ├── ValidationHelper.cs    # Input validation utilities
-│   └── IndexGenerator.cs      # Auto index number logic
-├── App.config                 # Connection string & settings
-├── Program.cs                 # Application entry point
-├── StudentManagementSystem.sln # Solution file
-└── README.md
+├── EsoftProject.sln                        # Visual Studio Solution file
+├── LICENSE                                 # MIT License
+└── EsoftProject/                           # Main C# Windows Forms Project
+    ├── Program.cs                          # Application entry point
+    ├── App.config                          # Runtime & SQL connection settings
+    ├── Home.cs                             # Role selection landing screen
+    ├── Login Teacher.cs                    # Teacher portal authentication
+    ├── RegisterationForm.cs                # Student CRUD & auto-index generator
+    ├── MarksEnterTeacher.cs                # 6-subject academic marks entry
+    ├── IndexNoCheckerforStudent.cs         # Student index verification gate
+    ├── Login Student.cs                    # Student authentication & signup
+    ├── StudentMenu.cs / StudentMarks.cs    # Student dashboard & grade viewer
+    ├── Calculator.cs                       # Built-in student utility calculator
+    ├── IdexNoCheckerforParent.cs           # Parent index verification gate
+    ├── AgreementforParent.cs               # Parent onboarding agreement
+    ├── ParentRegister.cs / Login Parent.cs # Parent signup & authentication
+    ├── ParentMenu.cs / MarksParent.cs      # Parent progress viewer
+    └── ParentNote.cs                       # Date-based parent notes CRUD
 ```
-
----
-
-## 🗺️ Roadmap
-
-- [x] Role-based authentication (Teacher, Student, Parent)
-- [x] Student registration with CRUD operations
-- [x] Auto-generated index numbers
-- [x] Subject marks entry & viewing
-- [x] Built-in calculator
-- [x] Personal notes system
-- [x] Input validation (NIC, phone, etc.)
-- [ ] Export reports to PDF/Excel
-- [ ] Grade calculation & GPA system
-- [ ] Email notifications to parents
-- [ ] Attendance tracking module
-- [ ] Migrate to WPF for modern UI
 
 ---
 
 ## 📄 License
 
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-
----
+Distributed under the **MIT License** — see [`LICENSE`](LICENSE) for details.
 
 <div align="center">
 
-**Built with ❤️ by [Shelum Hansana](https://github.com/ShelumHansana)**
+<br/>
 
+**Built with ❤️ by [Shelum Hansana](https://github.com/ShelumHansana)**  
 *IT Diploma Final Project — ESOFT Metro Campus*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2193b0,100:6dd5ed&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:060c1a,50:0f1d3a,100:38bdf8&height=110&section=footer" width="100%" alt="Footer" />
 
 </div>
